@@ -1,0 +1,64 @@
+/* Shared visual language, derived from the approved static hero. */
+:root {
+  --sh-surface: var(--bg, #fff);
+  --sh-ink: var(--ink, #171922);
+  --sh-muted: var(--mute, #7d8190);
+  --sh-sub: var(--sub, #777c89);
+  --sh-soft: #f7f7f5;
+  --sh-line: #e7e7e5;
+  --sh-black: #111;
+  --sh-radius: 16px;
+  --sh-glow: linear-gradient(90deg,#ffcf5a,#7dffa8,#5ad7ff,#9b7bff,#ff6fd8,#ffb36b);
+}
+.landing-content,.app-main { color:var(--sh-ink); }
+.app-main { padding-top:clamp(54px,7vh,80px); }
+.page-heading { max-width:720px;margin:0 auto 42px;text-align:center; }
+.page-heading p { max-width:500px;margin:18px auto 0; }
+.app-topline + .page-heading { max-width:none;text-align:left;margin:0 0 24px; }
+.section-heading h2,.page-heading h1,.support-row h2,.result h2 { font-weight:500;letter-spacing:-.035em;color:var(--sh-ink); }
+.muted-heading { display:block;color:var(--sh-muted); }
+.eyebrow,.aside-label,.cover-label,.meta,.section-note,.camera-label,.chat-speaker,.app-topline,.site-footer,.muted { color:var(--sh-muted); }
+.section-heading p,.page-heading p,.journey p,.scene-card p,.support-row p,.detail-list,.panel p,.observe-list,.video-empty p,.video-toolbar label,.chat-scene p,.result>p,.record-row p,.about-faq p,.confirm-dialog p,.resume p,.chat-help { color:var(--sh-sub); }
+.journey .big-word { color:var(--sh-muted);font-weight:400; }
+.detail-list svg,.video-empty>svg,.coach-mark { color:var(--sh-ink); }
+.scene-card,.panel,.stat,.result-summary,.search-box,.confirm-dialog { background:var(--sh-surface);border-color:var(--sh-line);border-radius:var(--sh-radius);box-shadow:none; }
+.scene-cover { background:var(--sh-soft);color:var(--sh-muted); }
+.scene-cover::before { border-color:var(--sh-muted);opacity:.12; }
+.scene-cover svg { color:var(--sh-ink);stroke-width:.8; }
+.soft-panel,.resume,.coach-panel,.video-frame { background:var(--sh-soft);border-color:var(--sh-line);border-radius:var(--sh-radius); }
+.tag,.tag.muted { background:var(--sh-soft);color:var(--sh-sub);border-radius:999px;padding:4px 10px; }
+.pill { position:relative;isolation:isolate;background:var(--sh-black);border-color:var(--sh-black);color:#fff;border-radius:999px;font-weight:500; }
+.pill:hover { background:#292929; }
+.pill:not(.secondary):not(.quiet):not(.danger)::before {
+  content:'';position:absolute;left:13%;right:13%;bottom:-5px;height:13px;
+  border-radius:50%;background:var(--sh-glow);filter:blur(9px);opacity:.42;
+  z-index:-1;pointer-events:none;
+}
+.lesson-actions .pill:not(.secondary):not(.quiet):not(.danger)::before { opacity:.65; }
+.pill:disabled::before { display:none; }
+.pill.secondary { background:var(--sh-surface);color:var(--sh-ink);border-color:var(--sh-line); }
+.pill.secondary:hover { background:var(--sh-soft); }
+.pill.quiet { color:var(--sh-sub);background:transparent;border-color:transparent; }
+.filter { background:var(--sh-surface);color:var(--sh-sub);border-color:var(--sh-line); }
+.filter[aria-pressed=true] { background:var(--sh-black);border-color:var(--sh-black);color:#fff; }
+.self-option,.chat-choice { background:var(--sh-surface);border-color:var(--sh-line);color:var(--sh-sub); }
+.self-option[aria-pressed=true],.chat-choice[aria-pressed=true] { background:var(--sh-soft);border-color:var(--sh-ink);color:var(--sh-ink); }
+.self-option span,.stat span,.result-summary span { color:var(--sh-muted); }
+.stepper { border-color:var(--sh-line); }
+.stepper a { color:var(--sh-muted); }
+.stepper a.active { border-color:var(--sh-black);color:var(--sh-black); }
+.notice,.storage-note { background:var(--sh-soft);color:var(--sh-sub);border-color:var(--sh-line); }
+.notice.error { background:var(--sh-surface);border-color:#d4a39d;color:#9d423a; }
+.chat-message { background:var(--sh-soft);border-color:var(--sh-line);color:var(--sh-ink); }
+.chat-message.mine { background:var(--sh-black);color:#fff;border-color:var(--sh-black); }
+.chat-message.mine .chat-speaker { color:#c4c4c4; }
+.result-mark { background:var(--sh-soft);border-color:var(--sh-line);color:var(--sh-black); }
+.journey,.journey article+article,.site-footer,.record-row,.about-faq details,.result-summary div+div { border-color:var(--sh-line); }
+.empty-state { border-color:var(--sh-line);color:var(--sh-sub); }
+.empty-state h2,.video-empty h3,.breadcrumbs a,.site-footer a { color:var(--sh-ink); }
+.toast { background:var(--sh-black); }
+.hands-art { animation:none!important;transition:none!important; }
+@media(max-width:600px) {
+  .page-heading { margin-bottom:32px; }
+  .app-main { padding-top:46px; }
+}

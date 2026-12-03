@@ -1,0 +1,6 @@
+Mode: built-in image_gen edit
+Edit target: assets/hands-clasp.png
+Style reference: assets/hands-cutout.png
+Output: assets/hands-clasp-red-black.png
+
+Use case: style-transfer. Edit target: image 1, the transparent PNG of two hands clasped together. Style reference: image 2, the original coral-red and charcoal-black reaching hands. Change only the hands' materials and colors in image 1 to match image 2: the hand and forearm entering from the LEFT, whose back faces the camera and fingers rest on top, must become luminous coral red (#ff655c) with smooth soft glow. The cupping hand and forearm entering from the RIGHT, including its thumb on top and all curled fingers underneath, must become matte charcoal-black with detailed black photographic skin texture and a slight red reflection at contact. Remove the gold ring. Preserve the exact clasp pose, hand outlines, anatomical finger count, size, positions, arm cropping, and 1536x1024 framing from image 1. Keep a real transparent alpha background everywhere outside the hands, including negative spaces. No background, checkerboard, border, text, white matte or extra objects. The result is a red and black material variant of the same clasped-hands animation pose.

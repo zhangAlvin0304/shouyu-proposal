@@ -1,0 +1,11 @@
+/* A quiet photographic background; the approved foreground stays static. */
+.hero-hand-wall{position:absolute;inset:0;z-index:0;pointer-events:none;overflow:hidden}
+.hero-hand-wall::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 46% 37% at 50% 50%,rgb(255 255 255 / var(--hero-center-wash,1)) 30%,rgb(255 255 255 / calc(.94 * var(--hero-center-wash,1))) 55%,rgb(255 255 255 / calc(.14 * var(--hero-center-wash,1))) 100%),linear-gradient(to bottom,white 0%,transparent 15%,transparent 52%,rgb(255 255 255 / .4) 75%,white 100%)}
+.hero-hand-wall .drift-wall{mask-image:linear-gradient(to bottom,transparent,#000 9%,#000 83%,transparent);-webkit-mask-image:linear-gradient(to bottom,transparent,#000 9%,#000 83%,transparent)}
+.hero-hand-wall .drift-wall__inner{background:#f3f3f2}
+.hero-hand-wall .drift-wall__overlay{opacity:.12}
+.hero-hand-wall .drift-wall__plane{cursor:default}
+.hero-content{z-index:1}
+@media(max-width:760px){
+  .hero-hand-wall::after{background:radial-gradient(ellipse 68% 35% at 50% 50%,rgb(255 255 255 / var(--hero-center-wash,1)) 30%,rgb(255 255 255 / calc(.96 * var(--hero-center-wash,1))) 56%,rgb(255 255 255 / calc(.2 * var(--hero-center-wash,1))) 100%),linear-gradient(to bottom,white,transparent 18%,transparent 55%,white 100%)}
+}

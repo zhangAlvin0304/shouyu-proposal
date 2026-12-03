@@ -1,0 +1,6 @@
+.hero-transfer-layer{position:fixed;inset:0;z-index:10000;pointer-events:auto;overflow:hidden;touch-action:none}
+.hero-transfer-particles,.hero-transfer-white{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.hero-transfer-white{background:#fff;opacity:0;will-change:opacity}
+html.hero-transfer-running{overscroll-behavior:none}
+.hero-transfer-running .hero h1,.hero-transfer-running .hero .copy>p,.hero-transfer-running .hero-orb{will-change:opacity}
+@media print{.hero-transfer-layer{display:none!important}}

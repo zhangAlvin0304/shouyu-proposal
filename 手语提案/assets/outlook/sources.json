@@ -1,0 +1,47 @@
+[
+  {
+    "key": "social",
+    "file": "sign-language-hands.jpg",
+    "photographer": "Kevin Malik",
+    "source": "https://www.pexels.com/photo/person-in-black-long-sleeve-shirt-doing-sign-language-9017392/",
+    "assetUrl": "https://images.pexels.com/photos/9017392/pexels-photo-9017392.jpeg?auto=compress&cs=tinysrgb&w=1200&q=85",
+    "alt": "双手进行手语动作的近景特写",
+    "width": 1200,
+    "height": 1863,
+    "position": "50% 50%",
+    "license": "https://www.pexels.com/license/",
+    "retrieved": "2026-12-04",
+    "usage": "Illustrative editorial imagery; no affiliation, endorsement, hearing status or specific signed-language meaning is asserted.",
+    "sha256": "54f70d92be38d9bdfd31a9b86b0865db7c6424d7a38bd1b7230e1dfb0ffca626"
+  },
+  {
+    "key": "commercial",
+    "file": "hospital-reception.jpg",
+    "photographer": "Pavel Danilyuk",
+    "source": "https://www.pexels.com/photo/a-medical-staff-in-a-clinic-7108317/",
+    "assetUrl": "https://images.pexels.com/photos/7108317/pexels-photo-7108317.jpeg?auto=compress&cs=tinysrgb&w=1200&q=85",
+    "alt": "医院前台工作人员在服务台接待两位来访者",
+    "width": 1200,
+    "height": 1797,
+    "position": "50% 65%",
+    "license": "https://www.pexels.com/license/",
+    "retrieved": "2026-12-04",
+    "usage": "Illustrative editorial imagery; no affiliation, endorsement, hearing status or specific signed-language meaning is asserted.",
+    "sha256": "bb8b15613cdeead894f349d85adacc0f22de5154e7e65c934a2b8af14c9ba7a8"
+  },
+  {
+    "key": "technology",
+    "file": "technology.jpg",
+    "photographer": "Sergei Starostin",
+    "source": "https://www.pexels.com/photo/blue-and-silver-circuit-board-6636476/",
+    "assetUrl": "https://images.pexels.com/photos/6636476/pexels-photo-6636476.jpeg?auto=compress&cs=tinysrgb&w=900&q=85",
+    "alt": "蓝色电路板上的芯片与电子元件",
+    "width": 900,
+    "height": 600,
+    "position": "50% 50%",
+    "license": "https://www.pexels.com/license/",
+    "retrieved": "2026-12-04",
+    "usage": "Illustrative editorial imagery; no affiliation, endorsement, hearing status or specific signed-language meaning is asserted.",
+    "sha256": "39408c9037b54c60a605b45b5ba8f95bbab17ae47fa18601de33a6576a3de475"
+  }
+]

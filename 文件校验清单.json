@@ -1,0 +1,721 @@
+{
+  "title": "手语提案",
+  "saved_at": "2026-12-04T04:14:59.434612+08:00",
+  "files": [
+    {
+      "path": "手语提案/DESIGN.md",
+      "bytes": 16281,
+      "sha256": "4749bb3759d173a7df6089c5451a3b145cb21ce49acda22efa0e8109364d79d2"
+    },
+    {
+      "path": "手语提案/README.md",
+      "bytes": 19767,
+      "sha256": "ff4b02b4f3b0d9e6b0f6387747db7327e115ed5a616350c0187c099689b8e34e"
+    },
+    {
+      "path": "手语提案/assets/backgrounds/blue-grain.jpg",
+      "bytes": 118681,
+      "sha256": "b260f5de1824b75fabcc60b31e3b2d0eba603ed7c9e162ee3cf8b5a396bfd789"
+    },
+    {
+      "path": "手语提案/assets/brand-theme.css",
+      "bytes": 1431,
+      "sha256": "d87ff02cb4a8a3e090d976c0b3a9a3635730abebe5af5bb42bd5d2a0b2a579d2"
+    },
+    {
+      "path": "手语提案/assets/competitor-carousel.css",
+      "bytes": 1939,
+      "sha256": "c1c0fba31e0c4dc71c5d4843a8a959918eae8263e0f11e99754230ad9065962c"
+    },
+    {
+      "path": "手语提案/assets/competitor-carousel.js",
+      "bytes": 302358,
+      "sha256": "b7cd47721cfcc4a37e804336e437cdb5023c963c5260bb72b035629a95d83d8d"
+    },
+    {
+      "path": "手语提案/assets/competitor-logos/bloom.jpg",
+      "bytes": 35887,
+      "sha256": "b51d99c57e581d761c3e2302a8dcd92547459ca9af7f9162a2e859412b14cae2"
+    },
+    {
+      "path": "手语提案/assets/competitor-logos/dictionary.jpg",
+      "bytes": 65895,
+      "sha256": "9c563392df576934306f82d417b2aeed5525334f332a2f132e389d5451f87b71"
+    },
+    {
+      "path": "手语提案/assets/competitor-logos/huaxia.jpg",
+      "bytes": 38476,
+      "sha256": "8ab8bc249f4bd974cc1300d5423276d64eab5fa26b6a24b932b0091ca7a25178"
+    },
+    {
+      "path": "手语提案/assets/competitor-logos/lingvano.jpg",
+      "bytes": 14627,
+      "sha256": "b95542624ea7e6ac5444755524337570427eac83dd7f35cf86d5be0d114d2d1c"
+    },
+    {
+      "path": "手语提案/assets/competitor-logos/signs-original.svg",
+      "bytes": 3072,
+      "sha256": "6bb8e66389813fca9d3fbccbe61d751ac288c2b9dd362d7ea900a746235907de"
+    },
+    {
+      "path": "手语提案/assets/competitor-logos/signs.svg",
+      "bytes": 3188,
+      "sha256": "93552d49a0f7ff1ff6e7e98e3bfbbd2096bd20fb5d1e3198ef2ed527cd7f0e57"
+    },
+    {
+      "path": "手语提案/assets/competitor-logos/sources.json",
+      "bytes": 1825,
+      "sha256": "ac14eea4a70b3ccc023e2eb82106122cfbec44e5aac11a69dea8943c834bd387"
+    },
+    {
+      "path": "手语提案/assets/fonts/AlibabaPuHuiTi-3-85-Bold.woff2",
+      "bytes": 5560840,
+      "sha256": "5947ecd5447c34865d036740f38afbf4364b3cf7bb3d399aba0f169b59c6ec35"
+    },
+    {
+      "path": "手语提案/assets/fonts/source.json",
+      "bytes": 510,
+      "sha256": "c83b4b9f346ca7a7b6baf06a17f83df2f3563072a642c45a6efa6fabea0a5760"
+    },
+    {
+      "path": "手语提案/assets/future-outlook.css",
+      "bytes": 7634,
+      "sha256": "bbae045cb071dfff3aabadaf6882d323375e586799d28d26e092105572236f0d"
+    },
+    {
+      "path": "手语提案/assets/future-outlook.js",
+      "bytes": 5887,
+      "sha256": "cb89a685e9794b2f1e508014ee05f6211b0ea0b794d25c3c4b5557135702ec15"
+    },
+    {
+      "path": "手语提案/assets/hand-wall/pexels-10029356.jpg",
+      "bytes": 16999,
+      "sha256": "24ace04e6e0caba8394d136534dd35c9eb43eaffdd6febe0f33c807bd187633b"
+    },
+    {
+      "path": "手语提案/assets/hand-wall/pexels-6321240.jpg",
+      "bytes": 54801,
+      "sha256": "2d9197e146db1a366bbfe62060d5f1d20418689dd26b310530e134dca5acb68a"
+    },
+    {
+      "path": "手语提案/assets/hand-wall/pexels-6321939.jpg",
+      "bytes": 37914,
+      "sha256": "853047c04038c27a327559f6f6d05ae51f95c295c7e79dbc807473aeb5a3b271"
+    },
+    {
+      "path": "手语提案/assets/hand-wall/pexels-7516283.jpg",
+      "bytes": 42462,
+      "sha256": "edb54a7c91d2ee42d7babf1e6c4ac40685a5d01af4ead2fac3d90c5454885d4f"
+    },
+    {
+      "path": "手语提案/assets/hand-wall/pexels-7516363.jpg",
+      "bytes": 35079,
+      "sha256": "0f94cc7f4fcb2174bb0aab46f71a7ce7c3a14ee3a8efcc03ed86403387602433"
+    },
+    {
+      "path": "手语提案/assets/hand-wall/pexels-9017017.jpg",
+      "bytes": 21334,
+      "sha256": "85309494eb74eabfdeea07cc978ad6af18153f831164d7b15342363aa5c90815"
+    },
+    {
+      "path": "手语提案/assets/hand-wall/pexels-9017433.jpg",
+      "bytes": 17906,
+      "sha256": "b2ac2991373082f96cdf801bd3cbad640d88ae8fab7eb883b6b8cdd9b4d09d09"
+    },
+    {
+      "path": "手语提案/assets/hand-wall/pexels-9017435.jpg",
+      "bytes": 16777,
+      "sha256": "9718697494398d7f42b16c49ef15a5d780deb3f14572ee488aba8a5b3bbea825"
+    },
+    {
+      "path": "手语提案/assets/hand-wall/sources.json",
+      "bytes": 4146,
+      "sha256": "07d54e1cb37d09a645ccf27e2bc2cede706b6698242f680b0ddac17a23473bc4"
+    },
+    {
+      "path": "手语提案/assets/hands-animation.js",
+      "bytes": 9321,
+      "sha256": "57d0c0c4384c9a1f789cb2b4b8c3c6540b0565036d9ba0c88b24dbb375420abb"
+    },
+    {
+      "path": "手语提案/assets/hands-clasp-prompt.txt",
+      "bytes": 1725,
+      "sha256": "ee6fb0e086fb4f36328044de01a32f21134aca2aa4d65e087d166686f1c9359f"
+    },
+    {
+      "path": "手语提案/assets/hands-clasp-red-black-prompt.txt",
+      "bytes": 1222,
+      "sha256": "f45acd8721f716d85fa9fd56b39ba12de3352543fb80e686676622ee08fec29a"
+    },
+    {
+      "path": "手语提案/assets/hands-clasp-red-black.png",
+      "bytes": 1215516,
+      "sha256": "7de8bebb30def8d79d9f42b7c84fef0abf61173b4e8e7489492c733f76ba1207"
+    },
+    {
+      "path": "手语提案/assets/hands-clasp.png",
+      "bytes": 1451691,
+      "sha256": "87cbd866ee3e969ff6eb0ab5407e71fcdff8c6651f9997f9a888061edb90a819"
+    },
+    {
+      "path": "手语提案/assets/hands-cutout.png",
+      "bytes": 409613,
+      "sha256": "920dc8833d3655e3d79db04d7e42b7832f2332dd1d00010d5aa89ae76fdf7b7e"
+    },
+    {
+      "path": "手语提案/assets/hands-edit-prompt.txt",
+      "bytes": 1462,
+      "sha256": "cc8be6bae7de96da58b5d96cb067996cde0050ce073cbec4c25a6939221239e0"
+    },
+    {
+      "path": "手语提案/assets/hands-natural-cutout.png",
+      "bytes": 1476432,
+      "sha256": "e46cb1c84695ae60da5b2373c989ff47dcfa8e4a770fea0b488c9ba725a36b51"
+    },
+    {
+      "path": "手语提案/assets/hands-natural-edit-prompts.txt",
+      "bytes": 2334,
+      "sha256": "a1ed5f2e3d2c20617637122005504f6f9750ec609b526d424a67f215e7df5b76"
+    },
+    {
+      "path": "手语提案/assets/learning.css",
+      "bytes": 15362,
+      "sha256": "b91b586cfd984d502214601533657386f83deb206e41378e49268e410dde456b"
+    },
+    {
+      "path": "手语提案/assets/learning.js",
+      "bytes": 32119,
+      "sha256": "be383ce51fc4b075f7cf24836731f0d0345ba71a1a933b2b35de232ce29a0e49"
+    },
+    {
+      "path": "手语提案/assets/market-charts.css",
+      "bytes": 5921,
+      "sha256": "2479c3bbda69f8c4e93bed80c8551b90cfc72727aa9e817bf163a0551a2d837e"
+    },
+    {
+      "path": "手语提案/assets/market-charts.js",
+      "bytes": 7680,
+      "sha256": "33f5a82c967581cda8dc10a423a785a16d16e3909fcf70470e99a34ec0d54c91"
+    },
+    {
+      "path": "手语提案/assets/market-data.json",
+      "bytes": 5508,
+      "sha256": "7ddec1e7cf380dda4b9d1e38b0862e7145a956915ffd9cd3f522ff6e9f52ef6a"
+    },
+    {
+      "path": "手语提案/assets/market-motion.js",
+      "bytes": 4881,
+      "sha256": "ddf221d07809e826a51bb54ef6bbbaa59efbc0d627492319efebad39d8508b30"
+    },
+    {
+      "path": "手语提案/assets/outlook/healthcare.jpg",
+      "bytes": 106978,
+      "sha256": "561801db7cd9d1b4f4bf9cb91d470f405312a16f7572b8ca9c152024544c70f2"
+    },
+    {
+      "path": "手语提案/assets/outlook/hospital-reception.jpg",
+      "bytes": 149080,
+      "sha256": "bb8b15613cdeead894f349d85adacc0f22de5154e7e65c934a2b8af14c9ba7a8"
+    },
+    {
+      "path": "手语提案/assets/outlook/sign-language-hands.jpg",
+      "bytes": 139071,
+      "sha256": "54f70d92be38d9bdfd31a9b86b0865db7c6424d7a38bd1b7230e1dfb0ffca626"
+    },
+    {
+      "path": "手语提案/assets/outlook/signing-portrait.jpg",
+      "bytes": 118741,
+      "sha256": "a69b9d314f162ea2ce171d108e24d430f66d7efa218e083752cc79ba47a831fe"
+    },
+    {
+      "path": "手语提案/assets/outlook/sources.json",
+      "bytes": 2257,
+      "sha256": "683338bdcb66497fb041ab8331252b2513b07fe35f1e418d15347eb510e74530"
+    },
+    {
+      "path": "手语提案/assets/outlook/technology.jpg",
+      "bytes": 83921,
+      "sha256": "39408c9037b54c60a605b45b5ba8f95bbab17ae47fa18601de33a6576a3de475"
+    },
+    {
+      "path": "手语提案/assets/presentation-effects.css",
+      "bytes": 37903,
+      "sha256": "f5a1e848422bf63f77b0c415a7f03eeb0b99ec85b1b97873dd01b199a2028639"
+    },
+    {
+      "path": "手语提案/assets/presentation-effects.js",
+      "bytes": 1272362,
+      "sha256": "007734b007e31368945f608c48ce573877637caf81514466732c51649f4932ee"
+    },
+    {
+      "path": "手语提案/assets/product-demo/demo-01.jpg",
+      "bytes": 140148,
+      "sha256": "096c4c8fc4caed7a4b06157595952344637c2d4904efa5dfd16ed825d0c5c8a7"
+    },
+    {
+      "path": "手语提案/assets/product-demo/demo-01.mp4",
+      "bytes": 3066557,
+      "sha256": "d732f5df994205fa04cf62ff96d7d858a2efd7d391acc21c0fa6ce77f01c96c7"
+    },
+    {
+      "path": "手语提案/assets/product-demo/demo-02.jpg",
+      "bytes": 127634,
+      "sha256": "51bbcc09688a143f4b32660763b7e6d912c55c8419c25c15f5e2198300541c98"
+    },
+    {
+      "path": "手语提案/assets/product-demo/demo-02.mp4",
+      "bytes": 2260978,
+      "sha256": "c95b0c94925056ebe17d45475b9cfa120d70f4d66ca832abde0749590ea34db6"
+    },
+    {
+      "path": "手语提案/assets/product-demo/demo-03.jpg",
+      "bytes": 106620,
+      "sha256": "33390b62bc1a4b025d870cecca1643f18aed837f5f6733296cff339d2695ad95"
+    },
+    {
+      "path": "手语提案/assets/product-demo/demo-03.mp4",
+      "bytes": 3383669,
+      "sha256": "17f3a2814f32694813c8b70ade14106595852a5c1082660d61907f2e642814c8"
+    },
+    {
+      "path": "手语提案/assets/product-demo/sources.json",
+      "bytes": 966,
+      "sha256": "c42f4297d07ffd580627aff152dd6ebdcfd8db22bf7018f4f2cf227b0c32ae06"
+    },
+    {
+      "path": "手语提案/assets/product-demo.css",
+      "bytes": 2165,
+      "sha256": "2803c7e7a836407b33ec72aea499af1da067363725a19ca3dbb90099a6c70369"
+    },
+    {
+      "path": "手语提案/assets/product-proposal.docx",
+      "bytes": 3756747,
+      "sha256": "2c93443722280511233c2fdfab03fb9fef7667991a46eae9fbcfcfcd28ac50a6"
+    },
+    {
+      "path": "手语提案/assets/product-proposal.txt",
+      "bytes": 11709,
+      "sha256": "7dd564bfa067cfba2e7f1890d931c3174a319034f57140f1f3a6b973439c7262"
+    },
+    {
+      "path": "手语提案/assets/product-showcase/illustration.svg",
+      "bytes": 6125,
+      "sha256": "1a71541a5fb10610287e41c9614db9dc8f02076a87f5996d059b8a802156786d"
+    },
+    {
+      "path": "手语提案/assets/product-showcase.css",
+      "bytes": 5235,
+      "sha256": "565f0b681224730e08e513e82ca36190ffb58625ad4430c851a2001c5dbc4943"
+    },
+    {
+      "path": "手语提案/assets/product-showcase.js",
+      "bytes": 1235,
+      "sha256": "7fdd8984761232f335964ae23983d53a63439aabb23b9f8609bc6e5d060cc5ab"
+    },
+    {
+      "path": "手语提案/assets/project-handbook.html",
+      "bytes": 97010,
+      "sha256": "1c8e7d2a073ca84e9dc4402099457c50c9893db22c30dbc2fb087862dadc5156"
+    },
+    {
+      "path": "手语提案/assets/project-reference.json",
+      "bytes": 68557,
+      "sha256": "cf69fd1b8d7260f6f0ba070c4c5036f3893a3db9c48b8ccb513c40a8eca1bb0f"
+    },
+    {
+      "path": "手语提案/assets/proposal-images/image1.png",
+      "bytes": 374090,
+      "sha256": "9d58c0e5c4f5b076de0f110ced99f4bd2276334976f3f85b900d1b2c3cb72cba"
+    },
+    {
+      "path": "手语提案/assets/proposal-images/image10.jpeg",
+      "bytes": 63744,
+      "sha256": "a8dc39e47f67b75a94847a5b8e943152f6efb165cd9c724946cbf73aff63b512"
+    },
+    {
+      "path": "手语提案/assets/proposal-images/image11.png",
+      "bytes": 975163,
+      "sha256": "30bdaa1ade44eb61fb5e1be05f86b8ce9c5259c83faedbcb71300289bff5f33f"
+    },
+    {
+      "path": "手语提案/assets/proposal-images/image12.png",
+      "bytes": 736094,
+      "sha256": "21668f01bba97016f7fb48385e6bde5f1d6942135d61a420dd7271de15d53b95"
+    },
+    {
+      "path": "手语提案/assets/proposal-images/image2.png",
+      "bytes": 234551,
+      "sha256": "625c8ff31bd41f1213a4aff1228f6eadaf257dadfc0e9cc946bd48d5c5193608"
+    },
+    {
+      "path": "手语提案/assets/proposal-images/image3.png",
+      "bytes": 326886,
+      "sha256": "e7b091236707425ebcc8f10d373dfbfe44ad0709b039196cc7de765696f7afda"
+    },
+    {
+      "path": "手语提案/assets/proposal-images/image4.jpeg",
+      "bytes": 124519,
+      "sha256": "56d3fa9e687009acba1a135ec7edbc0cd7b94d93d719dbdf03059c6f64306dc3"
+    },
+    {
+      "path": "手语提案/assets/proposal-images/image5.png",
+      "bytes": 394944,
+      "sha256": "fed35ebdbea962493abd71c089f880a55cdfd183daa0b5c07c98ade56e0ed47c"
+    },
+    {
+      "path": "手语提案/assets/proposal-images/image6.png",
+      "bytes": 216089,
+      "sha256": "c194e3d77d8975edb160d2350614c8d5dc1f710e1704ec4647780567e987a7f3"
+    },
+    {
+      "path": "手语提案/assets/proposal-images/image7.jpeg",
+      "bytes": 107430,
+      "sha256": "9b40879eadc8555904c4ac370c3569d8b6a812429b43dcf9942721ccc7e78605"
+    },
+    {
+      "path": "手语提案/assets/proposal-images/image8.jpeg",
+      "bytes": 51495,
+      "sha256": "00537054c84b9004a9739794ac70f12cbfae24b8b811b30597404f136e46c80b"
+    },
+    {
+      "path": "手语提案/assets/proposal-images/image9.png",
+      "bytes": 431822,
+      "sha256": "39822ca1d7d3422ea00f5eea0052aa441ab0556ecee9192766bec9146305b123"
+    },
+    {
+      "path": "手语提案/assets/proposal.css",
+      "bytes": 9946,
+      "sha256": "d8c1143f54d8dad397ff25a5574a738811c3fb7b19144c49db537db5ed7b4f0a"
+    },
+    {
+      "path": "手语提案/assets/proposal.js",
+      "bytes": 4510,
+      "sha256": "94ca6a9e152527d8129459b3b43e29734ce06b3a95a570b1f4980fb90669842f"
+    },
+    {
+      "path": "手语提案/assets/roadmap-content.json",
+      "bytes": 2587,
+      "sha256": "8d6e93c0c932b0da9c2becae88f178932e195c06667d4269aebd84f0943ca1ff"
+    },
+    {
+      "path": "手语提案/assets/section-transitions.css",
+      "bytes": 1591,
+      "sha256": "f6dcfac961905ee4975c0fad0237c520c4941e36bb9a2675e584cf0f47b4306c"
+    },
+    {
+      "path": "手语提案/assets/section-transitions.js",
+      "bytes": 7329,
+      "sha256": "0b64d8df152391c6890ebc266805dc0a35338933384d203519a3bd384a6818b7"
+    },
+    {
+      "path": "手语提案/assets/site-background.css",
+      "bytes": 867,
+      "sha256": "24b538e42f4f6e734251fcf5623a3042b2f094d1018a30737855efb118ea3f2f"
+    },
+    {
+      "path": "手语提案/assets/theme.css",
+      "bytes": 4499,
+      "sha256": "cbd869d2d45369c832910cb6d944f14c6f1280c5d14733139b8f72eb20c24388"
+    },
+    {
+      "path": "手语提案/index.html",
+      "bytes": 26306563,
+      "sha256": "00872478c9217a7ddeb1cde894caec3b8774be49e701311a55afc3d7fa302ac9"
+    },
+    {
+      "path": "手语提案/package-lock.json",
+      "bytes": 19831,
+      "sha256": "3a8bb710ed270c4543a95e3313fdae7076ae10ad21e95a8d643b6067c3568a42"
+    },
+    {
+      "path": "手语提案/package.json",
+      "bytes": 550,
+      "sha256": "bd37b3b9f468b74673f18f34c99ccb2178c7658f84dab256ece88d0e9fbdd8da"
+    },
+    {
+      "path": "手语提案/scripts/build-carousel.mjs",
+      "bytes": 592,
+      "sha256": "125e083c916198c1c304938f6e4881cc4689c747fc3439fddcc07fc01cf135e7"
+    },
+    {
+      "path": "手语提案/scripts/build-page.py",
+      "bytes": 18756,
+      "sha256": "3814616057063c9e9c5098c34a6d172ec969fbdb859a1877bfb1a6f877cb0492"
+    },
+    {
+      "path": "手语提案/scripts/market_charts.py",
+      "bytes": 7407,
+      "sha256": "608fe8fef2a2e666d55d722f1e8b716eda6d6ef99a0994208a8463bf1f814a8d"
+    },
+    {
+      "path": "手语提案/src/closing-fold.css",
+      "bytes": 1737,
+      "sha256": "e298901ee4e62d50ea15b21539501ca6a8e7a61ad8d37e3a21f1eefb873a7288"
+    },
+    {
+      "path": "手语提案/src/closing-fold.jsx",
+      "bytes": 8790,
+      "sha256": "5d16c14746daabe69ffc1986097a4966fb905e6813ef0a212a875e322ea64a3f"
+    },
+    {
+      "path": "手语提案/src/competitor-cards.css",
+      "bytes": 2183,
+      "sha256": "bf3a1fdb5671a6c827c82803ad8bc4785126741ecd97bfb702100f4c67dca28b"
+    },
+    {
+      "path": "手语提案/src/competitor-carousel.jsx",
+      "bytes": 2727,
+      "sha256": "26240b4ac423c565db73cf4d858198dd4acaedf727efba8633f9ad007c0df4d1"
+    },
+    {
+      "path": "手语提案/src/competitor-details.jsx",
+      "bytes": 3628,
+      "sha256": "6601fec913b9a5988e7ff6775fb1b5d5fb1aa9bc6e9905b851bc5b5a3e0885a4"
+    },
+    {
+      "path": "手语提案/src/components/AnimatedContent.jsx",
+      "bytes": 7453,
+      "sha256": "47ca89a6b5e7a41f950dcb5a869fce85ca94f9b48abf616c3311eec03b802e78"
+    },
+    {
+      "path": "手语提案/src/components/BellToggle.css",
+      "bytes": 4095,
+      "sha256": "2f1e31b6bb89971b61a6cb747f80611431c56a7e529bfae9997e627c219f09dc"
+    },
+    {
+      "path": "手语提案/src/components/BellToggle.jsx",
+      "bytes": 10428,
+      "sha256": "6f8613c6e1c65b46f2d6b43a6a4078cd4dc23b32d600312bbeabc7138fae36ef"
+    },
+    {
+      "path": "手语提案/src/components/BorderGlow.css",
+      "bytes": 4421,
+      "sha256": "0a3ab405014634647fe0e0e7a02062c6de5f1cf562fe0008f38dd9c6fd18de4c"
+    },
+    {
+      "path": "手语提案/src/components/BorderGlow.jsx",
+      "bytes": 8286,
+      "sha256": "53a72eaf2ed0ca7f64fe5be32e5fe2e155cb6d8f1c50e1ffbba265b9604ce7ef"
+    },
+    {
+      "path": "手语提案/src/components/BounceCards.css",
+      "bytes": 965,
+      "sha256": "70cbb750cf1a4585fa74702256a49f7898fc11dc62db5900f837ca91192b4b97"
+    },
+    {
+      "path": "手语提案/src/components/BounceCards.jsx",
+      "bytes": 11948,
+      "sha256": "0f340fbd25a13bc4d4c42101f31f951b48bd8d6bdd0db4ad6d0c46ea9bfc6b68"
+    },
+    {
+      "path": "手语提案/src/components/CardSwap.css",
+      "bytes": 2960,
+      "sha256": "39b5c62f785a445fbc73d7de13912bccc1425ecc4b9553296e62426b45e8069c"
+    },
+    {
+      "path": "手语提案/src/components/CardSwap.jsx",
+      "bytes": 30473,
+      "sha256": "a07f67d5a4d79800978218583c08a553146159a71f6e6e57e179ad5fb2240810"
+    },
+    {
+      "path": "手语提案/src/components/CircularText.css",
+      "bytes": 752,
+      "sha256": "9b41e9377a36550be8e3411fd741764291033df87785d44a07bb2f84ce541010"
+    },
+    {
+      "path": "手语提案/src/components/CircularText.jsx",
+      "bytes": 11333,
+      "sha256": "ef8f00b1a0ee45e83fd6cb0af5857b821db6bf368458aff12dd00a145b691343"
+    },
+    {
+      "path": "手语提案/src/components/DriftWall.css",
+      "bytes": 3010,
+      "sha256": "a9a2fe82949e28015d6c08d6ad7dfc7275ba4b25f5c271a35d33fd7caa41a533"
+    },
+    {
+      "path": "手语提案/src/components/DriftWall.jsx",
+      "bytes": 12350,
+      "sha256": "5ff4ad5deb1c3e69202a3401ffa06b8fb1b9a318ad0f2af1fe7af3071c52a730"
+    },
+    {
+      "path": "手语提案/src/components/FlexCarousel.css",
+      "bytes": 2434,
+      "sha256": "12ae281e18501340c3c9230491f0990abb899f6841af02db07a6a6495bc27adb"
+    },
+    {
+      "path": "手语提案/src/components/FlexCarousel.jsx",
+      "bytes": 42869,
+      "sha256": "aecaee449bfe04f7cef197c2ace1183228589f775d8b9a2ed65e63dc4ad00622"
+    },
+    {
+      "path": "手语提案/src/components/FlowingMenu.css",
+      "bytes": 3847,
+      "sha256": "f940a36e2c37a0f77a2a1fee33da5ce0ccae765c064912c2a3944b295918dd8c"
+    },
+    {
+      "path": "手语提案/src/components/FlowingMenu.jsx",
+      "bytes": 26532,
+      "sha256": "23fcabe0e3c1168605f5cc92ed4d75dabd00907aa864ae1518b3e24c5f5b34be"
+    },
+    {
+      "path": "手语提案/src/components/Orb.css",
+      "bytes": 207,
+      "sha256": "fa9562b1f22764fd7b3bddd0650814e99451fded48b46470742f4c44fe7d18e7"
+    },
+    {
+      "path": "手语提案/src/components/Orb.jsx",
+      "bytes": 22592,
+      "sha256": "187207d535746ce0178efbdce242ef65632c6410566e698e5ea7b0aab276f250"
+    },
+    {
+      "path": "手语提案/src/components/REACT-BITS-LICENSE.md",
+      "bytes": 2060,
+      "sha256": "4bdd1fa59a6b7d5954bc3b213dbc34e455c635a94bbcecf9293553797d0fad02"
+    },
+    {
+      "path": "手语提案/src/components/ScrambledText.css",
+      "bytes": 305,
+      "sha256": "f97bc94068526e6ebf22ecd2c2131c60e8d1afc6a83865f1501bfc63131caf08"
+    },
+    {
+      "path": "手语提案/src/components/ScrambledText.jsx",
+      "bytes": 14477,
+      "sha256": "b890d1f741d90c4357997881c02562e5790bbd1ba1d17721fdb0dfa23bb0ba04"
+    },
+    {
+      "path": "手语提案/src/definition-card.css",
+      "bytes": 3477,
+      "sha256": "0743c16cdf00136c8ec6e06b27bd6e06db5c5963b2f1b007a35c2ce25c990bc6"
+    },
+    {
+      "path": "手语提案/src/definition-card.jsx",
+      "bytes": 2721,
+      "sha256": "72a0e6c9309fc0d22c8f6c6ce4115fc1e80f151fde02399654e845bf166beab7"
+    },
+    {
+      "path": "手语提案/src/definition-scramble.css",
+      "bytes": 156,
+      "sha256": "2683384be0a8e570e817101e7e7a0cc3a8baeb69c20ca8dbc6d118407bbac739"
+    },
+    {
+      "path": "手语提案/src/definition-scramble.jsx",
+      "bytes": 662,
+      "sha256": "f6852507e6aa1f60587b49c6fe300c0b5b15e00b97b5d4857c8a2f45998f1fc3"
+    },
+    {
+      "path": "手语提案/src/hero-circular-brand.css",
+      "bytes": 485,
+      "sha256": "ee8bab9185906bc525fc73912b704debda9b073385edfeb0c9eaa2e8daf94378"
+    },
+    {
+      "path": "手语提案/src/hero-circular-brand.jsx",
+      "bytes": 957,
+      "sha256": "d473d4b7b9b142d01ea13e253779a06b7c03dc1ba1813649ad5e3238d1f5dad3"
+    },
+    {
+      "path": "手语提案/src/hero-drift-wall.css",
+      "bytes": 1290,
+      "sha256": "4c07ae2a6f4f120bda460c08a4f677e8e8f833b3d4a392f756504f2fcd383db0"
+    },
+    {
+      "path": "手语提案/src/hero-drift-wall.jsx",
+      "bytes": 1338,
+      "sha256": "ec28231da07f600be378dc83c2b84bff97a80f41628c3afe360d69c2b905cdab"
+    },
+    {
+      "path": "手语提案/src/hero-orb.css",
+      "bytes": 956,
+      "sha256": "5120141abe29f32aae8502ef3cf5f02ef90ea72b0fe189dcf0ad1d154283117d"
+    },
+    {
+      "path": "手语提案/src/hero-orb.jsx",
+      "bytes": 589,
+      "sha256": "176981812e94bc1c9cd653de6e88d1af79429feaa284225f55a8d5b6e46b0158"
+    },
+    {
+      "path": "手语提案/src/hero-transition-model.js",
+      "bytes": 2820,
+      "sha256": "55abd550de8a2d2d559b985f40df119ff5f2d032375f1a936c172815aa88dafc"
+    },
+    {
+      "path": "手语提案/src/hero-transition.css",
+      "bytes": 532,
+      "sha256": "2f788dca2cce62feb281d70da81cc3461fdd8aff9f93427b457f16401c6151fe"
+    },
+    {
+      "path": "手语提案/src/hero-transition.js",
+      "bytes": 12725,
+      "sha256": "12b7744942b8ac1f227f1541dfdaf1b741c619a5d2d92fac919bca65d91d81be"
+    },
+    {
+      "path": "手语提案/src/market-bell-tabs.css",
+      "bytes": 1661,
+      "sha256": "975caab3645e9c0b6e6e7d8c89109f562068bfcc6c05b1718b1cd501c9667ca4"
+    },
+    {
+      "path": "手语提案/src/market-bell-tabs.jsx",
+      "bytes": 2521,
+      "sha256": "816ae5f008b88f721cda7593fc1ed9c006b8200c0b469ec6049c6f85db500e11"
+    },
+    {
+      "path": "手语提案/src/market-flowing-menu.css",
+      "bytes": 2985,
+      "sha256": "becf7c07e4b0d843be82edda54e36cb48788b1767482960ad91baf4b00c5fec2"
+    },
+    {
+      "path": "手语提案/src/market-flowing-menu.jsx",
+      "bytes": 7495,
+      "sha256": "2f6332bfb8b77479e307595d1ff7057268f19e460622512dc9c5d2a6f517431f"
+    },
+    {
+      "path": "手语提案/src/page-scroll-lock.js",
+      "bytes": 1404,
+      "sha256": "44b01cbeb9851c2fa3dc8c8fbe2f20e5009b2c88df7eef7b3825062804d7d1e5"
+    },
+    {
+      "path": "手语提案/src/presentation-effects.jsx",
+      "bytes": 335,
+      "sha256": "53db01ef4a11fe5aa247e69ef6518c3d9616f52f6fed2a0b2033f0a2d010db38"
+    },
+    {
+      "path": "手语提案/src/roadmap-climber.js",
+      "bytes": 8298,
+      "sha256": "18a276f7e1803bcc2b72f30d548979157590f29a4ca4a6d77958efa6d5bf1d57"
+    },
+    {
+      "path": "手语提案/src/roadmap-journey.js",
+      "bytes": 1984,
+      "sha256": "42ca83f4a52de8b539bd8177f249880f77b1f37af42a1b86a3dbfec4d367747c"
+    },
+    {
+      "path": "手语提案/src/roadmap-timeline.css",
+      "bytes": 5870,
+      "sha256": "cc237f9c284ac49188c2fabaa6027f411cb858c763aa23c9b04ca4b645efff9d"
+    },
+    {
+      "path": "手语提案/src/roadmap-timeline.jsx",
+      "bytes": 6783,
+      "sha256": "5db7cb189cb88f972d21f234efa99183aa27b323e90e00235184b7698fd34d3f"
+    },
+    {
+      "path": "手语提案/src/section-transition-entry.js",
+      "bytes": 183,
+      "sha256": "07098ac2bfe1ad0f77a4af8645e2363e8bd45470b7049231193b9b284a135601"
+    },
+    {
+      "path": "手语提案/src/section-transition-model.js",
+      "bytes": 1954,
+      "sha256": "9673734c991a4947c1e54a6ab275261e557205d94ce06d4bb01cb029ef8f4f14"
+    },
+    {
+      "path": "手语提案/src/section-transitions.css",
+      "bytes": 1707,
+      "sha256": "4e49b85c3156d1f8f46d4ed41c76aa33737302922dc01dfbc4ad15d29133b018"
+    },
+    {
+      "path": "手语提案/src/section-transitions.js",
+      "bytes": 9165,
+      "sha256": "6ef660156203f77bcb36d1f39395baf132ceb2991b56ac792250d09dc1f7eb98"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 360" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" class="showcase-art">
+  <!-- Original blue-pen characters, drawn for this product presentation. -->
+  <defs>
+    <pattern id="showcase-hatching" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(-20)"><path d="M1 0V7" stroke="currentColor" stroke-width="1.2" opacity=".6"/></pattern>
+  </defs>
+  <g class="showcase-character showcase-character--1" style="--draw-delay:0s;--float-delay:0s">
+    <path class="showcase-draw" pathLength="1" d="M96 337 92 254Q89 228 111 217L125 212M159 216Q184 218 187 244L194 306 177 309 169 257M110 251 102 300 84 298 86 255"/>
+    <path class="showcase-draw" pathLength="1" d="M113 210Q108 192 114 179Q119 163 134 162Q157 160 165 177L160 201 149 214Q135 224 113 210ZM119 214 120 230Q135 240 150 225L150 213"/>
+    <path class="showcase-fill" fill="currentColor" stroke="none" d="M110 184Q103 166 117 156Q129 143 149 153Q172 155 165 178L154 184 149 169Q136 180 110 184Z"/>
+    <path class="showcase-draw" pathLength="1" d="m145 189 1 7-6 1m-9 8q8 5 13-1M111 266Q141 275 170 262L178 333M134 275 132 338M101 336 125 338M146 340 176 337M190 302l10 12m-7-9 9-1m-116-5-3 10 9 2"/>
+    <path class="showcase-fill" fill="url(#showcase-hatching)" d="M110 267Q141 276 169 264L177 335 145 338 135 290 130 337 101 336Z"/>
+    <path class="showcase-draw" pathLength="1" d="M174 235q18-15 27-42m-4 6 4-13 4 2-1 14m-2-4 8-3"/>
+  </g>
+  <g class="showcase-character showcase-character--2" style="--draw-delay:.25s;--float-delay:-1.4s">
+    <!-- A thought taking shape: a light bulb, a soft sweater and striped skirt. -->
+    <path class="showcase-draw" pathLength="1" d="M264 153c-1-17-15-20-14-38 1-25 39-32 48-6 7 17-9 28-10 43m-23 2 22-1m-21 8 19-1m-17 7 14-1m-12-14-3-28 8 5 7-7-5 30"/>
+    <path class="showcase-draw" pathLength="1" d="M260 170q-24 4-25 29l-8 63 14 2 13-54m32-42q31 4 33 30l7 47-16 3-10-41M252 193q20 18 46 0M252 211l-1 62q23 11 51 1l-4-62M255 278l-18 29q39 14 74-1l-12-29M257 312l-3 27m32-27 5 28m-44 1 17 1m18 0 20-1"/>
+    <path class="showcase-draw" pathLength="1" d="m254 283-6 21m23-20-1 23m17-22 7 21m-59-42-3 12 7 1 5-10m69-20 1 11 9-1-1-8"/>
+    <path class="showcase-fill" fill="url(#showcase-hatching)" d="m264 219 22-3 4 26-22 4Z"/>
+    <path class="showcase-draw" pathLength="1" d="m238 100-11-8m32-17-2-14m35 17 7-12m14 29 13-5"/>
+  </g>
+  <g class="showcase-character showcase-character--3" style="--draw-delay:.5s;--float-delay:-2.5s">
+    <!-- Raised hand and long, relaxed sleeves; not a specific signed word. -->
+    <path class="showcase-draw" pathLength="1" d="M393 338 389 261Q380 220 399 206L420 200M447 207q17 14 18 46l10 82M397 262q34 13 64-1m-36 12 7 66m-38 0 24 1m25-1 30-1"/>
+    <path class="showcase-draw" pathLength="1" d="M410 204q-17-10-16-27 0-23 21-26 20-2 27 15l2 29-16 13m-21-1 3 15 18 1 7-16m-19-32 2 9 6 1m-11 10q9 4 14-2"/>
+    <path class="showcase-fill" fill="currentColor" stroke="none" d="M395 179q-16-8-10-23 3-9 13-9 8-17 24-8 22-4 24 14 2 12-8 17l-12-9-12 7-12-4Z"/>
+    <path class="showcase-draw" pathLength="1" d="M398 220q-22 5-24 27l-12 58-17-3 4-66q5-24 33-29M449 213q23-43 21-83l-13-63 19-4q22 41 23 78 2 53-23 102m-14-176-6-17 2-8 7 7-1-29q0-8 5-8t6 8l2 27 5-8q4-3 7 0l-3 25M347 302l-4 12 6 2 4-7 2 9 6-3 2-12"/>
+    <path class="showcase-draw" pathLength="1" d="m489 22 8-12m1 34 16-2m-66-18-9-11"/>
+    <path class="showcase-fill" fill="url(#showcase-hatching)" d="M392 269q31 10 69-1l13 67-31 4-18-54-7 54-24-1Z"/>
+  </g>
+  <g class="showcase-character showcase-character--4" style="--draw-delay:.75s;--float-delay:-3.8s">
+    <!-- A star held between two hands. -->
+    <path class="showcase-draw" pathLength="1" d="m648 64 12-32 15 30 35-9-16 30 27 24-37 3-8 35-21-29-31 18 7-36-30-18Z"/>
+    <path class="showcase-draw" pathLength="1" d="M641 156q-17-5-26-22l-1-30 10-8m4-4-13-2-8 9q-16 11-15 43 1 42 37 66M683 156q23-5 29-26l-2-27-12-9m-1-5 12 1 9 11q18 19 14 51-4 35-35 56"/>
+    <path class="showcase-draw" pathLength="1" d="M643 150q-15 11-13 29 2 25 28 27 31 1 33-27 1-20-18-29m-31 23 2 6m24-6 1 6m-22 13q11 8 21-2M630 207q-28 23-26 57l-6 73m99-129q27 24 21 64l5 65M610 262q47 15 103-1M655 273l-3 64m-52 1 35 1m40-1 47-1"/>
+    <path class="showcase-fill" fill="currentColor" stroke="none" d="M633 183q4-8 10-1 8-8 14 0 6-6 12 1 5-6 12-1l-3 16q-22 18-39-2Z"/>
+    <path class="showcase-draw" pathLength="1" d="m621 287-4 35m13-36-3 32m67-34 4 36m9-37 4 34M744 83l9-9m-21-21 4-11m20 65 14 2"/>
+  </g>
+  <g class="showcase-character showcase-character--5" style="--draw-delay:1s;--float-delay:-.8s">
+    <!-- A friend holding a small screen and waving back. -->
+    <path class="showcase-draw" pathLength="1" d="M856 180q-10-13-5-28 5-19 24-18 21 1 23 20l-4 25-15 12-23-11m11-29 1 10-5 3m3 11q8 4 14-2M859 187l-1 10m23-8 5 10M854 198q-30 9-28 38l5 58q29 13 60 0l6-76"/>
+    <path class="showcase-fill" fill="url(#showcase-hatching)" d="M853 157q-20-8-10-25 10-16 31-9 26-6 31 15 6 15-9 29l-9-25-18 3Z"/>
+    <path class="showcase-draw" pathLength="1" d="m841 220 16 37 29-11m-43-24 20 20 15-8M894 201q21-8 32-34l15 5q-8 37-38 49M927 166l-1-12 4-2 4 9 2-21q3-6 6-1l-1 17 7-12q5-4 7 2l-9 21m-6 3 9-1M838 298l-8 39m39-37 13 38m-58 2 18 1m32 0 20-1"/>
+    <path class="showcase-draw" pathLength="1" d="m878 229 28-8 12 46-31 7Z"/>
+    <path class="showcase-fill" fill="currentColor" fill-opacity=".14" stroke="none" d="m878 229 28-8 12 46-31 7Z"/>
+    <path class="showcase-draw" pathLength="1" d="m888 231 10-3m0 37 4-1m-43 35-6 31M967 150q12 10 6 23m3-32q18 15 10 35"/>
+  </g>
+  <g class="showcase-doodle" style="--draw-delay:1.2s">
+    <path class="showcase-draw" pathLength="1" d="M973 272q-8-32 18-35 12-23 33-7 20-3 23 17 7 24-16 31l-10 21-5-18-42-1m15-25 8 1m9-1 8-1m9-2 8-1"/>
+    <path class="showcase-draw" pathLength="1" d="m54 222 6-15 7 13 16 2-12 10 1 16-12-9-15 7 4-15-10-10Z"/>
+    <path class="showcase-draw" pathLength="1" d="M78 348q215-7 436-1t534-4" opacity=".32"/>
+  </g>
+</svg>

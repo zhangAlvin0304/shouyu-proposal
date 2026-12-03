@@ -1,0 +1,13 @@
+/* A real, opaque handoff between chapters. Reading positions have no styles. */
+.chapter-cover{position:fixed;inset:0;z-index:10020;overflow:hidden;pointer-events:auto;touch-action:none;contain:paint;--chapter-cover:0;--chapter-sweep:100%}
+.chapter-cover__panel{position:absolute;inset:0;background:linear-gradient(135deg,#f9fbff,#eaf2ff 52%,#f3f7fd);will-change:transform,opacity}
+.chapter-cover__panel+ .chapter-cover__panel{display:none}
+.chapter-cover:is([data-effect="cinema"],[data-effect="research"]){opacity:var(--chapter-cover)}
+.chapter-cover[data-effect="cards"] .chapter-cover__panel{width:50.1%;right:auto;transform:translateX(calc((var(--chapter-cover) - 1) * 100%));border-right:1px solid #c8d6ef}
+.chapter-cover[data-effect="cards"] .chapter-cover__panel+ .chapter-cover__panel{display:block;left:auto;right:0;transform:translateX(calc((1 - var(--chapter-cover)) * 100%));border-left:1px solid #c8d6ef}
+.chapter-cover:is([data-effect="paper"],[data-effect="rise"]) .chapter-cover__panel{transform:translateY(var(--chapter-sweep));border-block:1px solid #bdcdec}
+.chapter-cover[data-effect="editorial"] .chapter-cover__panel{transform:translateX(var(--chapter-sweep));border-inline:1px solid #bdcdec}
+.chapter-cover[data-effect="fold"] .chapter-cover__panel{height:50.1%;bottom:auto;transform:translateY(calc((var(--chapter-cover) - 1) * 100%));border-bottom:1px solid #bdcdec}
+.chapter-cover[data-effect="fold"] .chapter-cover__panel+ .chapter-cover__panel{display:block;top:auto;bottom:0;transform:translateY(calc((1 - var(--chapter-cover)) * 100%));border-top:1px solid #bdcdec}
+html.chapter-transfer-running{overscroll-behavior:none}
+@media print{.chapter-cover{display:none!important}}

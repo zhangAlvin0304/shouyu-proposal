@@ -1,0 +1,33 @@
+[
+  {
+    "name": "华夏手语通",
+    "file": "huaxia.jpg",
+    "source": "https://apps.apple.com/cn/app/%E5%8D%8E%E5%A4%8F%E6%89%8B%E8%AF%AD%E9%80%9A-%E4%BD%A0%E6%83%B3%E5%AD%A6%E7%9A%84%E9%80%9A%E7%94%A8%E6%89%8B%E8%AF%AD-%E8%BF%99%E5%84%BF%E9%83%BD%E6%9C%89/id6446576052?uo=4",
+    "assetUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/43/70/2e/43702e8b-ed4d-78bd-fd9c-093c260301da/AppIcon-0-0-1x_U007emarketing-0-6-0-0-85-220.png/512x512bb.jpg"
+  },
+  {
+    "name": "国家通用手语词典",
+    "file": "dictionary.jpg",
+    "source": "https://apps.apple.com/cn/app/%E5%9B%BD%E5%AE%B6%E9%80%9A%E7%94%A8%E6%89%8B%E8%AF%AD%E8%AF%8D%E5%85%B8-%E6%89%8B%E8%AF%AD%E4%B8%AD%E7%9A%84-%E6%99%AE%E9%80%9A%E8%AF%9D/id1447603697?uo=4",
+    "assetUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/26/2a/ce/262ace9f-af57-896e-6d00-94141a1c9c93/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/512x512bb.jpg"
+  },
+  {
+    "name": "Lingvano",
+    "file": "lingvano.jpg",
+    "source": "https://apps.apple.com/us/app/lingvano-learn-sign-language/id1547252782?uo=4",
+    "assetUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cc/22/b5/cc22b5b4-3b8c-55da-0231-5720c6570c38/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
+  },
+  {
+    "name": "ASL Bloom",
+    "file": "bloom.jpg",
+    "source": "https://apps.apple.com/us/app/asl-bloom-sign-language/id1631587710?uo=4",
+    "assetUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e4/2e/c2/e42ec2bb-6804-7349-45c8-b2f08587c671/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
+  },
+  {
+    "name": "Signs",
+    "file": "signs.svg",
+    "source": "https://signs-ai.com/",
+    "assetUrl": "https://signs-ai.com/",
+    "note": "Official complete header SVG wordmark, unchanged paths; displayed on a purple square."
+  }
+]

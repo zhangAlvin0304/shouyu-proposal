@@ -1,0 +1,33 @@
+/* Blue controls and the hero's lavender/cyan glow share one palette. */
+:root{
+  --accent:#486bc4;
+  --accent-hover:#3b5bae;
+  --accent-bright:#5b8cff;
+  --accent-bright-hover:#82a7ff;
+  --accent-soft:#edf3ff;
+  --accent-soft-hover:#e1ebff;
+  --accent-line:#cbd9f4;
+  --on-accent:#ffffff;
+  --on-accent-bright:#101e3c;
+  --accent-depth:#344c87;
+  --ambient-lavender:#d2b5f5;
+  --ambient-blue:#c8cff6;
+  --ambient-cyan:#b8e8f2;
+}
+
+.screen-heading h2,.definition-copy h2,.definition-card .definition-card__title{color:var(--accent)}
+
+.tab-list button{
+  transition:background-color .2s ease,color .2s ease,border-color .2s ease;
+}
+.tab-list button:hover{background:var(--accent-soft);border-color:var(--accent-line)}
+.tab-list button[aria-selected=true]{color:var(--on-accent);background:var(--accent);border-color:var(--accent)}
+.tab-list button[aria-selected=true]:hover{background:var(--accent-hover);border-color:var(--accent-hover)}
+@media(hover:hover) and (pointer:fine){
+  .market-charts .chart-tabs.market-bell-tabs .bell-toggle__button:hover{background:var(--accent-soft)}
+  .market-charts .chart-tabs.market-bell-tabs .bell-toggle[data-on=true] .bell-toggle__button:hover{background:var(--accent-hover)}
+}
+
+.tab-list button:focus-visible{outline-color:var(--accent)}
+.bell-toggle:has(.bell-toggle__button:focus-visible){outline-color:var(--accent)}
+@media(prefers-reduced-motion:reduce){.tab-list button{transition:none}}

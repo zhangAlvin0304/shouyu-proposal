@@ -1,0 +1,61 @@
+{
+  "source": "《手语教学产品提案汇报 (1).docx》内 image1.png、image2.png、image3.png，按原图转录，未独立核验。",
+  "datasets": {
+    "demand": {
+      "title": "需求基数 vs 专业翻译供给（数量级缺口）",
+      "unit": "人数规模 · 万人 · 对数刻度", "scale": "log", "min": 0.01, "max": 10000,
+      "ticks": [0.01, 0.1, 1, 10, 100, 1000, 10000],
+      "note": "人数采用对数刻度；“不足”数值按上限绘制。",
+      "items": [
+        {"label": "听力残疾人", "short": "听力残疾人", "value": 2780, "display": "约 2,780 万人", "plotLabel": "约 2,780", "source": "中国残联 / 新华社", "color": "#325b8a"},
+        {"label": "聋人群体", "short": "聋人群体", "value": 2400, "display": "约 2,400 万人", "plotLabel": "约 2,400", "source": "中国残联 2025", "color": "#719bc1"},
+        {"label": "以手语为主要语言者", "short": "手语使用者", "value": 420, "display": "约 420 万人", "plotLabel": "约 420", "source": "Ethnologue 2021", "color": "#19bfa9"},
+        {"label": "持证手语翻译", "short": "持证翻译", "value": 1, "display": "不足 1 万人", "plotLabel": "不足 1", "source": "2025 媒体报道", "bound": true, "color": "#8b9ba9"},
+        {"label": "全职手语翻译", "short": "全职翻译", "value": 0.05, "display": "不足 500 人", "plotLabel": "不足 0.05", "source": "媒体报道", "bound": true, "color": "#183e6f"}
+      ]
+    },
+    "coverage": {
+      "title": "公共服务场所手语覆盖缺口（待核口径）",
+      "unit": "公共服务场所 · %", "max": 100, "ticks": [0, 20, 40, 60, 80, 100],
+      "items": [
+        {"label": "已有手语翻译覆盖", "short": "已有覆盖", "value": 3, "display": "约 3%", "plotLabel": "约 3%", "color": "#19bfa9"},
+        {"label": "尚未覆盖缺口", "short": "尚未覆盖", "value": 97, "display": "约 97%", "plotLabel": "约 97%", "color": "#9bb0c4"}
+      ]
+    },
+    "procurement": {
+      "title": "国内 B/G 端手语培训与数字化公开采购案例对比",
+      "unit": "采购金额 · 万元（人民币）", "max": 65, "ticks": [0, 10, 20, 30, 40, 50, 60],
+      "items": [
+        {"label": "浙江特教职院", "short": "浙江特教", "value": 58.15, "display": "58.15 万元", "plotLabel": "58.15", "source": "手语数字化设备采购", "color": "#325b8a"},
+        {"label": "北京手语翻译", "short": "北京翻译", "value": 44.8, "display": "44.80 万元", "plotLabel": "44.80", "source": "远程视频服务（年）", "color": "#719bc1"},
+        {"label": "上海残联", "short": "上海残联", "value": 34.96, "display": "34.96 万元", "plotLabel": "34.96", "source": "800 人窗口手语培训", "color": "#19bfa9"},
+        {"label": "四川省残联", "short": "四川残联", "value": 10, "display": "约 10 万级", "plotLabel": "约 10", "source": "手语培训项目（基准）", "color": "#8b9ba9"},
+        {"label": "贵州乌当区", "short": "贵州乌当", "value": 3, "display": "3 万元", "plotLabel": "3", "source": "30 人特教手语培训", "color": "#183e6f"}
+      ]
+    },
+    "market": {
+      "title": "中国「手语教学＋培训＋测评」核心市场测算",
+      "unit": "年市场规模估算 · 亿元 / 年", "max": 6, "ticks": [0, 1, 2, 3, 4, 5, 6],
+      "note": "基准估算顶部浅色段表示 1.8–2.0 亿 / 年的估算区间。",
+      "items": [
+        {"label": "保守估算", "short": "保守估算", "value": 0.5, "display": "0.5 亿 / 年", "plotLabel": "0.5", "source": "低情景", "color": "#8b9ba9"},
+        {"label": "基准估算", "short": "基准估算", "value": 1.8, "upper": 2, "display": "约 1.8–2.0 亿 / 年", "plotLabel": "约 1.8–2.0", "source": "中性情景", "color": "#325b8a"},
+        {"label": "乐观估算", "short": "乐观估算", "value": 5.5, "display": "5.5 亿 / 年", "plotLabel": "5.5", "source": "高情景", "color": "#19bfa9"}
+      ]
+    },
+    "structure": {
+      "title": "全球手语学习应用市场结构参照",
+      "unit": "市场份额 · %", "max": 100, "ticks": [0, 20, 40, 60, 80, 100],
+      "note": "机构合规培训为增速最快细分（CAGR 15.7%，行业报告口径）。",
+      "items": [
+        {"label": "个人与家庭学习", "short": "个人与家庭", "value": 42.7, "display": "42.7%", "plotLabel": "42.7%", "color": "#719bc1"},
+        {"label": "企业 / 机构合规培训及其他细分", "short": "企业 / 机构等", "value": 57.3, "display": "57.3%", "plotLabel": "57.3%", "color": "#19bfa9"}
+      ]
+    }
+  },
+  "panels": [
+    {"title": "中国手语教学与无障碍服务：供需缺口现状", "charts": ["demand", "coverage"], "source": "数据来源：中国残联 / 新华社（2024–2025）、Ethnologue（2021）、公开媒体及公益组织披露（覆盖率为待核口径）。整理日期：2026-12-03。"},
+    {"title": "公开采购案例对比", "charts": ["procurement"], "source": "数据来源：已整理政府采购公告与公开报道（上海残联 / 浙江特教职院 / 北京远程服务 / 四川残联 / 贵州乌当区）。整理日期：2026-12-03。"},
+    {"title": "手语教学赛道市场空间与结构参照（估算 / 行业报告口径）", "charts": ["market", "structure"], "source": "注：中国核心市场为自下而上测算值（不含数字人 / 系统集成延伸市场）；全球份额引自附件行业分析报告，仅供提案参考。"}
+  ]
+}
